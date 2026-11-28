@@ -1,0 +1,7 @@
+﻿11-28 20:30:04.638  3443  3443 D RegistroIncidencias: C├ílculo realizado: total=313.20
+11-28 20:30:15.347  3443  3443 D RegistroIncidencias: C├ílculo realizado: total=313.20
+11-28 20:30:24.818  3443  3443 D RegistroIncidencias: JSON de incidencia preparado
+11-28 20:30:27.780  3443  3443 D RegistroIncidencias: Solicitando ubicaci├│n actual
+11-28 20:30:31.407  3443  3443 D RegistroIncidencias: Ubicaci├│n obtenida
+11-28 20:30:31.473  3443  3443 D RegistroIncidencias: Solicitando ubicaci├│n actual
+11-28 20:30:31.478  3443  3443 D RegistroIncidencias: Ubicaci├│n obtenida

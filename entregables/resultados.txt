@@ -1,0 +1,11 @@
+﻿Práctica: Registro de incidencias
+Pruebas: 4 pruebas JUnit aprobadas; 0 fallos.
+Debug: 
+11.423132 MB (11423132 bytes)
+Release: 
+1.264675 MB (1264675 bytes)
+Firma release: APK verificado con apksigner (APK Signature Scheme v2; CN=Omar; RSA 2048).
+Logs Debug: capturas\logcat_debug.txt
+Logs Release: capturas\logcat_release.txt (verificación pendiente).
+Emuladores: Pixel 7a (pruebas Android 17) y Tablet_10_API37 (en validación).
+Pruebas en celular físico: pendiente de confirmar.
